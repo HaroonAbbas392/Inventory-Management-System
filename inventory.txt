@@ -1,0 +1,4 @@
+101|Mouse|Electronics|9000.00|3
+102|Wheat|Grains|30.00|1000
+103|Laptop|Electronics|45000.00|1
+104|Hoodies|Clothings|4500.00|5
